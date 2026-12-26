@@ -1,0 +1,29 @@
+From: PayPal Security <support@paypa1-security.example>
+To: test@example.com
+Reply-To: verify@random-mail.example
+Return-Path: bounce@random-mail.example
+Subject: URGENT: Verify your account immediately
+Date: Tue, 01 Sep 2026 10:30:00 +0530
+Message-ID: <phishing-001@example>
+Authentication-Results: mx.example;
+    spf=fail smtp.mailfrom=paypa1-security.example;
+    dkim=none;
+    dmarc=fail header.from=paypa1-security.example
+Received-SPF: fail
+Received: from suspicious-mail.example (198.51.100.20)
+    by relay.example with ESMTP;
+    Tue, 01 Sep 2026 10:29:40 +0000
+Received: from mail-client.example (192.0.2.10)
+    by suspicious-mail.example with ESMTP;
+    Tue, 01 Sep 2026 10:29:20 +0000
+
+Hello,
+
+URGENT! Your account will be suspended within 24 hours.
+
+Please verify your password and payment details immediately.
+
+https://bit.ly/demo-tracex
+
+Regards,
+Security Team
